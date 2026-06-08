@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Project page for SMF-PSNN, a high-precision RGB-NIR vision-tactile sensing framework based on neural inverse rendering.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="SMF-PSNN | High-Precision RGB-NIR Vision-Tactile Sensing">
+  <meta property="og:description" content="Neural inverse rendering for geometry reconstruction, image synthesis, and robotic tactile perception.">
+  <meta property="og:image" content="assets/images/overview.webp">
+  <title>SMF-PSNN | High-Precision RGB-NIR Vision-Tactile Sensor</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="#top" aria-label="SMF-PSNN home">SMF-PSNN</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span>Menu</span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <a href="#overview">Overview</a>
+        <a href="#system">System</a>
+        <a href="#method">Method</a>
+        <a href="#results">Results</a>
+        <a href="#applications">Applications</a>
+        <a href="#citation">Citation</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow">IEEE/ASME Transactions on Mechatronics · 2025</p>
+        <h1>High-Precision RGB-NIR Vision-Tactile Sensor via Neural Inverse Rendering for Robotic Perception</h1>
+        <p class="authors">
+          <span>Yuankai Lin</span>
+          <a href="https://github.com/JayvenLu" target="_blank" rel="noreferrer">Xiaofan Lu</a>
+          <span>Hua Yang</span>
+        </p>
+        <p class="affiliation">Huazhong University of Science and Technology</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://doi.org/10.1109/TMECH.2025.3640680" target="_blank" rel="noreferrer">IEEE Paper</a>
+          <a class="button button-secondary" href="#citation">Citation</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="overview" class="section section-first">
+      <div class="container">
+        <div class="figure-frame figure-scroll" tabindex="0" aria-label="Scrollable paper overview figure">
+          <img src="assets/images/overview.webp" width="2200" height="482" alt="Overview of the RGB-NIR tactile sensing, geometry reconstruction, illumination calibration, image rendering, and downstream perception pipeline.">
+        </div>
+        <div class="section-heading split-heading">
+          <div>
+            <p class="section-index">01 · Overview</p>
+            <h2>One calibrated model, multiple tactile capabilities.</h2>
+          </div>
+          <p>SMF-PSNN unifies curved-surface geometry reconstruction, multi-LED illumination self-calibration, neural inverse rendering, and force-aware robotic perception within a single RGB-NIR vision-tactile sensing framework.</p>
+        </div>
+        <div class="principles">
+          <article>
+            <span>Geometry</span>
+            <h3>High-fidelity surface normals</h3>
+            <p>RGB-NIR observations and position-aware photometric reasoning recover contact geometry over the sensor's curved compliant surface.</p>
+          </article>
+          <article>
+            <span>Optics</span>
+            <h3>Self-calibrated near-field lighting</h3>
+            <p>A spatially varying multi-LED model estimates illumination and reflectance parameters for reliable reconstruction and rendering.</p>
+          </article>
+          <article>
+            <span>Perception</span>
+            <h3>Transferable tactile images</h3>
+            <p>Neural inverse rendering produces tactile observations that support force estimation, pose estimation, fingerprint recognition, and slip detection.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="system" class="section section-muted">
+      <div class="container media-layout">
+        <div class="media-copy">
+          <p class="section-index">02 · Sensor system</p>
+          <h2>Curved RGB-NIR sensing through a compact beam-splitting architecture.</h2>
+          <p>GelSplitter couples a compliant tactile interface with visible and near-infrared imaging. The complementary observations improve photometric conditioning while retaining the spatial coverage required for robotic contact tasks.</p>
+          <p>The calibration process jointly identifies geometric, optical, and normal-force parameters, linking camera observations to surface shape and physical interaction.</p>
+        </div>
+        <figure class="paper-figure">
+          <img src="assets/images/sensor-design.webp" width="1800" height="774" alt="GelSplitter sensor structure and RGB-NIR beam-splitting optical system.">
+          <figcaption>GelSplitter structure and RGB-NIR optical design.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="method" class="section">
+      <div class="container">
+        <div class="section-heading split-heading">
+          <div>
+            <p class="section-index">03 · Method</p>
+            <h2>SMF-PSNN combines photometric stereo with neural inverse rendering.</h2>
+          </div>
+          <p>The method estimates surface normals under near-field, multi-source illumination and reconstructs tactile images through learned inverse rendering. Its shared calibration links geometry, lighting, reflectance, and normal force.</p>
+        </div>
+        <div class="figure-frame figure-scroll method-figure" tabindex="0" aria-label="Scrollable SMF-PSNN method figure">
+          <img src="assets/images/smf-psnn-method.webp" width="2400" height="1596" alt="SMF-PSNN method diagram including near-field multi-LED modeling, normal estimation, and neural inverse rendering.">
+        </div>
+        <div class="method-steps" aria-label="Method stages">
+          <div><span>01</span><strong>RGB-NIR acquisition</strong></div>
+          <div><span>02</span><strong>Illumination calibration</strong></div>
+          <div><span>03</span><strong>Normal reconstruction</strong></div>
+          <div><span>04</span><strong>Inverse rendering</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="results" class="section section-dark">
+      <div class="container">
+        <div class="section-heading split-heading">
+          <div>
+            <p class="section-index">04 · Core results</p>
+            <h2>Precision gains across reconstruction and rendering.</h2>
+          </div>
+          <p>Evaluation covers surface-normal recovery, depth reconstruction, tactile image rendering, and force estimation on the curved sensor surface.</p>
+        </div>
+        <div class="metrics">
+          <article><strong>28.2%</strong><span>normal error reduction</span></article>
+          <article><strong>4.926°</strong><span>surface-normal MAE</span></article>
+          <article><strong>0.05 mm</strong><span>depth MAE</span></article>
+          <article><strong>30.22 dB</strong><span>rendering PSNR</span></article>
+        </div>
+        <div class="result-grid">
+          <figure class="paper-figure result-wide">
+            <img src="assets/images/normal-results.webp" width="2100" height="887" alt="Surface normal and depth reconstruction results across evaluated objects.">
+            <figcaption>Surface-normal and depth reconstruction results.</figcaption>
+          </figure>
+          <figure class="paper-figure result-wide">
+            <img src="assets/images/rendering-pipeline.webp" width="1900" height="558" alt="Tactile image rendering pipeline and qualitative rendering comparison.">
+            <figcaption>Neural inverse rendering reaches 30.22 dB PSNR, 6.33 dB above the single-light-source baseline.</figcaption>
+          </figure>
+          <figure class="paper-figure">
+            <img src="assets/images/force-results.webp" width="1800" height="690" alt="Normal force reconstruction results and comparisons.">
+            <figcaption>Normal-force reconstruction under calibrated contact.</figcaption>
+          </figure>
+          <figure class="paper-figure">
+            <img src="assets/images/fingerprint-pressure.webp" width="1300" height="1072" alt="Rendered tactile pressure patterns and contact details.">
+            <figcaption>Rendered contact appearance and fine surface detail.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="applications" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-index">05 · Applications</p>
+          <h2>From synthetic tactile data to contact-rich perception.</h2>
+          <p class="heading-note">The calibrated rendering model supports three representative downstream tasks in contact-rich robotic perception.</p>
+        </div>
+        <div class="application-grid">
+          <article class="application-card">
+            <figure>
+              <img src="assets/images/pose-estimation.webp" width="1600" height="990" alt="Needle eye, needle tip, and knot pose estimation using synthetic tactile samples.">
+            </figure>
+            <div class="application-copy">
+              <p class="card-label">Pose estimation</p>
+              <h3>Accurate learning from 200 synthetic samples.</h3>
+              <dl>
+                <div><dt>Needle eye / tip</dt><dd>0.995</dd></div>
+                <div><dt>Knot</dt><dd>0.944</dd></div>
+              </dl>
+              <p class="metric-note">mAP<sub>50–95</sub></p>
+            </div>
+          </article>
+          <article class="application-card">
+            <figure>
+              <img src="assets/images/fingerprint-recognition.webp" width="1600" height="712" alt="Fingerprint recognition examples and classification results from tactile images.">
+            </figure>
+            <div class="application-copy">
+              <p class="card-label">Fingerprint recognition</p>
+              <h3>Fine tactile texture remains identifiable.</h3>
+              <dl>
+                <div><dt>Accuracy</dt><dd>0.810</dd></div>
+                <div><dt>False positive rate</dt><dd>0.032</dd></div>
+              </dl>
+            </div>
+          </article>
+          <article class="application-card">
+            <figure>
+              <img src="assets/images/slip-detection.webp" width="1500" height="1093" alt="Slip detection sequences and performance for robotic manipulation tasks.">
+            </figure>
+            <div class="application-copy">
+              <p class="card-label">Slip detection</p>
+              <h3>Reliable temporal contact-state recognition.</h3>
+              <dl>
+                <div><dt>Average F1</dt><dd>94.3%</dd></div>
+                <div><dt>Needle-task F1</dt><dd>96.0%</dd></div>
+              </dl>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="citation" class="section section-muted">
+      <div class="container citation-layout">
+        <div>
+          <p class="section-index">06 · Citation</p>
+          <h2>Cite the published work.</h2>
+          <p>The published paper is available from the official IEEE DOI page.</p>
+          <a class="text-link" href="https://doi.org/10.1109/TMECH.2025.3640680" target="_blank" rel="noreferrer">Open the IEEE paper <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="citation-box">
+          <button id="copy-citation" type="button">Copy BibTeX</button>
+          <pre id="bibtex"><code>@article{lin2025highprecision,
+  title={High-Precision RGB-NIR Vision-Tactile Sensor via Neural Inverse Rendering for Robotic Perception},
+  author={Lin, Yuankai and Lu, Xiaofan and Yang, Hua},
+  journal={IEEE/ASME Transactions on Mechatronics},
+  pages={1--12},
+  year={2025},
+  doi={10.1109/TMECH.2025.3640680}
+}</code></pre>
+          <p id="copy-status" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>SMF-PSNN · Huazhong University of Science and Technology</p>
+      <p>© <span id="year">2025</span> The authors</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
